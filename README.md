@@ -16,10 +16,7 @@ Use the *Genius Song Lyrics with Language Information* dataset
 (https://www.kaggle.com/datasets/carlosgdcj/genius-song-lyrics-with-language-information)  
 Place the CSV at project root as `song_lyrics.csv` (filtered to English, ≥50 chars).
 
-## 🛠️ Setup
-```bash
-pip install -r requirements.txt
-jupyter notebook MusicRecommendationSystem.ipynb
+
 
 
 
